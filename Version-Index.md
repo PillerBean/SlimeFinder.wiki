@@ -15,6 +15,10 @@
 | SlimeFinder v3.10.12.3（历史归档） | 测试版 | [v3.10.12.3-archive](https://github.com/PillerBean/SlimeFinder/releases/tag/v3.10.12.3-archive) |
 | SlimeFinder v3.10.12.2（历史归档） | 测试版 | [v3.10.12.2-archive](https://github.com/PillerBean/SlimeFinder/releases/tag/v3.10.12.2-archive) |
 | SlimeFinder v3.10.12.1（历史归档） | 测试版 | [v3.10.12.1-archive](https://github.com/PillerBean/SlimeFinder/releases/tag/v3.10.12.1-archive) |
+| SlimeFinder v3.10.11.1（历史归档） | 测试版 | [v3.10.11.1-archive](https://github.com/PillerBean/SlimeFinder/releases/tag/v3.10.11.1-archive) |
+| SlimeFinder v3.10.10.2（历史归档） | 测试版 | [v3.10.10.2-archive](https://github.com/PillerBean/SlimeFinder/releases/tag/v3.10.10.2-archive) |
+| SlimeFinder v3.10.10.1（历史归档） | 测试版 | [v3.10.10.1-archive](https://github.com/PillerBean/SlimeFinder/releases/tag/v3.10.10.1-archive) |
+| SlimeFinder v3.10.9（历史归档） | 测试版 | [v3.10.9-archive](https://github.com/PillerBean/SlimeFinder/releases/tag/v3.10.9-archive) |
 | SlimeFinder v3.10.8（历史归档） | 测试版 | [v3.10.8-archive](https://github.com/PillerBean/SlimeFinder/releases/tag/v3.10.8-archive) |
 | SlimeFinder v3.10.7（历史归档） | 测试版 | [v3.10.7-archive](https://github.com/PillerBean/SlimeFinder/releases/tag/v3.10.7-archive) |
 | SlimeFinder v3.10.6（历史归档） | 测试版 | [v3.10.6-archive](https://github.com/PillerBean/SlimeFinder/releases/tag/v3.10.6-archive) |
@@ -40,7 +44,15 @@
 | SlimeFinder v3.9.2（历史归档） | 测试版 | [v3.9.2-archive](https://github.com/PillerBean/SlimeFinder/releases/tag/v3.9.2-archive) |
 | SlimeFinder v3.9.1（历史归档） | 测试版 | [v3.9.1-archive](https://github.com/PillerBean/SlimeFinder/releases/tag/v3.9.1-archive) |
 | SlimeFinder v3.9.0（历史归档） | 测试版 | [v3.9.0-archive](https://github.com/PillerBean/SlimeFinder/releases/tag/v3.9.0-archive) |
+| SlimeFinder v3.8.11（历史归档） | 测试版 | [v3.8.11-archive](https://github.com/PillerBean/SlimeFinder/releases/tag/v3.8.11-archive) |
+| SlimeFinder v3.8.10（历史归档） | 测试版 | [v3.8.10-archive](https://github.com/PillerBean/SlimeFinder/releases/tag/v3.8.10-archive) |
+| SlimeFinder v3.8.9（历史归档） | 测试版 | [v3.8.9-archive](https://github.com/PillerBean/SlimeFinder/releases/tag/v3.8.9-archive) |
+| SlimeFinder v3.8.8（历史归档） | 测试版 | [v3.8.8-archive](https://github.com/PillerBean/SlimeFinder/releases/tag/v3.8.8-archive) |
+| SlimeFinder v3.8.7（历史归档） | 测试版 | [v3.8.7-archive](https://github.com/PillerBean/SlimeFinder/releases/tag/v3.8.7-archive) |
+| SlimeFinder v3.8.6（历史归档） | 测试版 | [v3.8.6-archive](https://github.com/PillerBean/SlimeFinder/releases/tag/v3.8.6-archive) |
+| SlimeFinder v3.8.5（历史归档） | 测试版 | [v3.8.5-archive](https://github.com/PillerBean/SlimeFinder/releases/tag/v3.8.5-archive) |
 | SlimeFinder v3.8.4（历史归档） | 测试版 | [v3.8.4-archive](https://github.com/PillerBean/SlimeFinder/releases/tag/v3.8.4-archive) |
+| SlimeFinder v3.8.3（历史归档） | 测试版 | [v3.8.3-archive](https://github.com/PillerBean/SlimeFinder/releases/tag/v3.8.3-archive) |
 | SlimeFinder v3.8.2（历史归档） | 测试版 | [v3.8.2-archive](https://github.com/PillerBean/SlimeFinder/releases/tag/v3.8.2-archive) |
 | SlimeFinder v3.8.1（历史归档） | 测试版 | [v3.8.1-archive](https://github.com/PillerBean/SlimeFinder/releases/tag/v3.8.1-archive) |
 | SlimeFinder v3.8.0（历史归档） | 测试版 | [v3.8.0-archive](https://github.com/PillerBean/SlimeFinder/releases/tag/v3.8.0-archive) |
@@ -99,6 +111,9 @@
 | SlimeFinder v3.5.6（历史归档） | 测试版 | [v3.5.6-archive](https://github.com/PillerBean/SlimeFinder/releases/tag/v3.5.6-archive) |
 | SlimeFinder v3.5.5（历史归档） | 测试版 | [v3.5.5-archive](https://github.com/PillerBean/SlimeFinder/releases/tag/v3.5.5-archive) |
 | SlimeFinder v3.5.4（历史归档） | 测试版 | [v3.5.4-archive](https://github.com/PillerBean/SlimeFinder/releases/tag/v3.5.4-archive) |
+| SlimeFinder v3.5.0（历史归档） | 正式版 | [v3.5.0-archive](https://github.com/PillerBean/SlimeFinder/releases/tag/v3.5.0-archive) |
+| SlimeFinder v3.4.13（历史归档） | 测试版 | [v3.4.13-archive](https://github.com/PillerBean/SlimeFinder/releases/tag/v3.4.13-archive) |
+| SlimeFinder v3.4.12（历史归档） | 测试版 | [v3.4.12-archive](https://github.com/PillerBean/SlimeFinder/releases/tag/v3.4.12-archive) |
 | SlimeFinder v3.4.11（历史归档） | 测试版 | [v3.4.11-archive](https://github.com/PillerBean/SlimeFinder/releases/tag/v3.4.11-archive) |
 | SlimeFinder v3.4.10（历史归档） | 测试版 | [v3.4.10-archive](https://github.com/PillerBean/SlimeFinder/releases/tag/v3.4.10-archive) |
 | SlimeFinder v3.4.9（历史归档） | 测试版 | [v3.4.9-archive](https://github.com/PillerBean/SlimeFinder/releases/tag/v3.4.9-archive) |
@@ -122,5 +137,7 @@
 | SlimeFinder v3.3.0（历史归档） | 正式版 | [v3.3.0-archive](https://github.com/PillerBean/SlimeFinder/releases/tag/v3.3.0-archive) |
 | SlimeFinder v3.2.1（历史归档） | 测试版 | [v3.2.1-archive](https://github.com/PillerBean/SlimeFinder/releases/tag/v3.2.1-archive) |
 | SlimeFinder v3.2.1（历史归档） | 测试版 | [v003.002.001-archive](https://github.com/PillerBean/SlimeFinder/releases/tag/v003.002.001-archive) |
+| SlimeFinder v3.1.1（历史归档） | 正式版 | [v3.1.1-archive](https://github.com/PillerBean/SlimeFinder/releases/tag/v3.1.1-archive) |
+| SlimeFinder v2.8.4（历史归档） | 正式版 | [v2.8.4-archive](https://github.com/PillerBean/SlimeFinder/releases/tag/v2.8.4-archive) |
 
-共 116 个已发布版本。
+共 133 个已发布版本。
