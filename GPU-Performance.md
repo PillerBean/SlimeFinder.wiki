@@ -1,6 +1,6 @@
 # GPU 与性能
 
-## 3.16.0.2 测试版速度参考
+## 3.16.0.3 测试版速度参考
 
 > 数据用于性能量级参考，不是所有硬件的承诺。测试机：AMD Ryzen 5 5600（6C/12T）
 > + Radeon RX 6750 GRE 10GB，Windows 11 x64，Release 构建。
@@ -61,6 +61,16 @@ GPU 采样打分本身约 54 ms/400k 中心；结果候选、覆盖与折算面�
 | Java 4097×513 GPU 扫描 | 2.0 ms | **0.6 ms** |
 
 结果逐位一致。详见 `docs/research/3.16.1/gpu_java_word_tiles.md`。
+
+## 3.16.x H1 全图预筛阶段 B
+
+全图环形 K3 预筛的 GPU H1 内核阶段 B 改为按「通过块 × dx」展开，4 个 dz 用滑动和：
+
+- 中等范围 Java 预筛：约 750 ms → **507 ms**；
+- 全图 Java 预筛：约 96.96 s → **90.31 s**；
+- 种子哈希逐位一致。
+
+详见 `docs/research/3.16.1/gpu_h1_prescan_stage_b.md`。
 
 ## CPU 参考
 
